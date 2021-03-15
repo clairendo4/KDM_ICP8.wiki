@@ -44,10 +44,17 @@ CREATING ONTOLOGIES FROM CREATED TRIPLETS
 
 ***
 First we create and save our ontology as an owl/xml syntax function file. I named my ontology as triplets.owl
-![](https://github.com/clairendo4/KDM_ICP8/blob/main/SCREENSHOTS/ontology1.png)
+![](https://github.com/clairendo4/KDM_ICP8/blob/main/SCREENSHOTS/1%20saving%20ontology.png)
 Now i create my entities based on the triplets, i will create ontologies for output1,output2 and output3
 
 ***
 ONTOLOGY FOR OUTPUT1
 
 ***
+My output1 text file which was triplets from my text1 file , Because i used a large text file, i had so many unique SPOs , so i created a table
+SPO TABLE FOR TEXT1
+
+CREATING ENTITIES IN PROTEGE
+i created entity classes for my subjects and objects as well as object property subclasses for my predicates
+
+subjects
