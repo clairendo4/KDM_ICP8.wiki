@@ -29,9 +29,25 @@ With the help of the codes we used in ICP3, I was able to apply the similar to c
 Importing modules and libraries needed to perform triplet extraction
 ![](https://github.com/clairendo4/KDM_ICP8/blob/main/SCREENSHOTS/1.png)
 ![](https://github.com/clairendo4/KDM_ICP8/blob/main/SCREENSHOTS/2%20installing%20stanza.png)
+
+***
+
 **Performing triplet extraction on text1**
 ![](https://github.com/clairendo4/KDM_ICP8/blob/main/SCREENSHOTS/3%20triplet%20extraction%20text1.png)
 **performing triplet extraction on text2**
 ![](https://github.com/clairendo4/KDM_ICP8/blob/main/SCREENSHOTS/4%20triplet%20extraction%20text2.png)
 **performing triplet extraction on text3**
 ![](https://github.com/clairendo4/KDM_ICP8/blob/main/SCREENSHOTS/5.%20triplet%20extraction%20text3.png)
+
+***
+CREATING ONTOLOGIES FROM CREATED TRIPLETS 
+
+***
+First we create and save our ontology as an owl/xml syntax function file. I named my ontology as triplets.owl
+![](https://github.com/clairendo4/KDM_ICP8/blob/main/SCREENSHOTS/ontology1.png)
+Now i create my entities based on the triplets, i will create ontologies for output1,output2 and output3
+
+***
+ONTOLOGY FOR OUTPUT1
+
+***
