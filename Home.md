@@ -109,3 +109,18 @@ Viewing our ontology in webvowl
 ![](https://github.com/clairendo4/KDM_ICP8/blob/main/SCREENSHOTS/3%20webvowl.png)
 ![](https://github.com/clairendo4/KDM_ICP8/blob/main/SCREENSHOTS/3%20webvowl2.png)
 ![](https://github.com/clairendo4/KDM_ICP8/blob/main/SCREENSHOTS/3%20webvowl3.png)
+**WHAT I LEARNED IN THIS ICP**
+In this ICP, I Learned more about triplets by performing triplet extraction on some text abstracts and how to create ontologies from scratch. 
+
+***
+
+**CHALLENGES FACED**
+This was a straightforward task , i only faced challenges in understanding what exactly was required in terms of how many subjects, objects and predicates for each of the text. So i found my self extracting triplets from large files and ended up with lots of triplets but i was able to input all the unique SPOs in protege and produced my ontology
+
+***
+
+**SCREENSHOT OF GITHUB REPOSITORY**
+
+***
+
+**VIDEO LINK**
