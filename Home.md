@@ -120,7 +120,8 @@ This was a straightforward task , i only faced challenges in understanding what 
 ***
 
 **SCREENSHOT OF GITHUB REPOSITORY**
-
+![](https://github.com/clairendo4/KDM_ICP8/blob/main/SCREENSHOTS/GITHUB%20REPOSITORY.png)
 ***
 
 **VIDEO LINK**
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=79998cfe-5a1a-43ad-a724-aced000b1bb6
