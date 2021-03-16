@@ -2,7 +2,7 @@
 
 ***
 
-OBJECTIVES
+**OBJECTIVES**
 
 ***
 
@@ -40,7 +40,7 @@ Importing modules and libraries needed to perform triplet extraction
 ![](https://github.com/clairendo4/KDM_ICP8/blob/main/SCREENSHOTS/5.%20triplet%20extraction%20text3.png)
 
 ***
-CREATING ONTOLOGIES FROM CREATED TRIPLETS 
+**CREATING ONTOLOGIES FROM CREATED TRIPLETS **
 
 ***
 First we create and save our ontology as an owl/xml syntax function file. I named my ontology as triplets.owl
@@ -48,7 +48,7 @@ First we create and save our ontology as an owl/xml syntax function file. I name
 Now i create my entities based on the triplets, i will create ontologies for output1,output2 and output3
 
 ***
-ONTOLOGY FOR OUTPUT1
+**ONTOLOGY FOR OUTPUT1**
 
 ***
 My output1 text file which was triplets from my text1 file , Because i used a large text file, i had so many unique SPOs , so i created a table for better visualization
@@ -63,7 +63,7 @@ My output1 text file which was triplets from my text1 file , Because i used a la
 
 ***
 
-CREATING ENTITIES IN PROTEGE
+**CREATING ENTITIES IN PROTEGE**
 
 ***
 
@@ -94,7 +94,7 @@ Viewing ontology in webvowl
 
 ***
 
-CREATING ONTOLOGY FOR OUTPUT3
+**CREATING ONTOLOGY FOR OUTPUT3**
 
 ***
 Below is a table showing the subjects, predicates and objects from my text3 triplet extraction
